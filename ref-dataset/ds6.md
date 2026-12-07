@@ -1,0 +1,22 @@
+{
+  "ds6_ข8": "white_rua",
+  "ds6_ง7": "white_khun",
+  "ds6_ฉ7": "white_khon",
+  "ds6_ค6": "white_ma",
+  "ds6_ง6": "white_met",
+  "ds6_จ6": "white_bia",
+  "ds6_ฉ6": "white_bia",
+  "ds6_ค5": "white_bia",
+  "ds6_ญ5": "white_bia",
+  "ds6_จ4": "red_bia",
+  "ds6_ฉ4": "red_bia",
+  "ds6_ก3": "white_rua",
+  "ds6_ข3": "red_khon",
+  "ds6_ค3": "red_khun",
+  "ds6_ง3": "red_bia",
+  "ds6_จ3": "red_khon",
+  "ds6_ฉ3": "red_ma",
+  "ds6_ญ3": "red_bia",
+  "ds6_ง2": "red_ma",
+  "ds6_ญ1": "red_rua"
+}

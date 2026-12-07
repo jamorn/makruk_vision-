@@ -1,0 +1,20 @@
+{
+  "ds9_ช8": "red_rua",
+  "ds9_ค7": "red_rua",
+  "ds9_จ7": "red_khun",
+  "ds9_ฉ7": "red_khon",
+  "ds9_ก6": "red_bia",
+  "ds9_ข6": "red_bia",
+  "ds9_ฉ6": "red_bia",
+  "ds9_ญ6": "red_bia",
+  "ds9_ค5": "red_met",
+  "ds9_ฉ5": "white_bia",
+  "ds9_ญ5": "white_bia",
+  "ds9_ก4": "white_bia",
+  "ds9_ค4": "white_bia",
+  "ds9_จ4": "white_khon",
+  "ds9_ข3": "white_rua",
+  "ds9_ง2": "white_rua",
+  "ds9_จ2": "white_ma",
+  "ds9_ง1": "white_khun"
+}

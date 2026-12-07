@@ -1,0 +1,48 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# ===== รูปภาพ / ผลลัพธ์ (ไฟล์ใหญ่ ไม่ควรขึ้น git) =====
+outputs/
+compare_out/
+result_test/
+samples/
+res-gas/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+
+# ===== Dataset (รูป + binary ของข้อมูล) =====
+dataset_dl/
+ref-dataset/*.bin
+
+# ===== ไฟล์สำรอง / ขยะ =====
+*.bak
+*.tmp
+*.swp
+*~
+build_dict copy.py
+~/ 
+
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===== Editor =====
+.vscode/
+.idea/
+*.sublime-*
+
+# ===== หมายเหตุ =====
+# - โค้ด (.py), README.md, dictionary.json ยังถูก track
+# - ถ้าต้องการเก็บ test_images ตัวอย่างจริง ให้ใช้ Git LFS หรือแยกที่เก็บ
